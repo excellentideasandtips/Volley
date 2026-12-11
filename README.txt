@@ -1,9 +1,4 @@
-Beach Club Drazdiak v3
-
-GitHub Pages: v repozitari Volley nahraj vsetky 4 aplikacne subory (index.html, manifest.webmanifest, icon.svg, sw.js) do korena vetvy main. README je volitelny.
-
-Upozornenie: v3 uklada udaje pod novym klucom; pred prechodom zo starej verzie si exportuj predchadzajuci zapas. Stare JSON zalohy nie su kompatibilne s v3.
-
-Offline: po prvom online nacitani cez HTTPS funguje service worker.
-Historia: zobrazuje poslednych 30 rozohravok, CSV obsahuje vsetky udalosti.
-Oprava: zmena vitaza historickej rozohravky; poslednu udalost lze vratit tlacidlom Spat.
+Beach Club Drazdiak v3.1
+Upload index.html, sw.js, manifest.webmanifest, icon.svg to GitHub Pages repository root.
+New: Vym. counts completed rallies on court, including legacy v3 matches by reverse replay of substitutions.
+The same localStorage key as v3 is used. Back up before updating.
