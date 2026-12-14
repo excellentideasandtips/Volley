@@ -1,6 +1,6 @@
-BEACH VOLLEY STATS v1
-GitHub repository: excellentideasandtips/Volley
-Nahraj index.html, manifest.webmanifest, icon.svg, sw.js do korena vetvy main.
-GitHub Settings > Pages > Deploy from a branch > main > /(root).
-UPOZORNENIE: Podanie sa automaticky meni pri zisku podania a strieda hracov timu. Po zaciatku noveho setu skontroluj podavajuceho. Historicka oprava vitaza neprepoctava nasledujuce poradie podania.
-Statistiky akcii sa zbieraju iba pre Team 1; Team 2 ma mena a skore.
+BEACH VOLLEY STATS v2
+Repo: excellentideasandtips/Volley
+Nahraj index.html, manifest.webmanifest, sw.js a icon.svg do korena repository.
+Oba timy: 2 hraci, individualne aj timove statistiky.
+Pozor: stare zalohy v1 nie su kompatibilne s v2. Pred aktualizaciou exportuj data.
+Po historickej oprave vitaza over podavajuceho. Pri dalsom sete nastav prveho podavajuceho podla reality.

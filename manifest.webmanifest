@@ -1,1 +1,1 @@
-{"name": "BEACH VOLLEY STATS", "short_name": "Beach Volley", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#17283e", "theme_color": "#075985", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]}
+{"name": "BEACH VOLLEY STATS", "short_name": "Beach Volley", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#16263d", "theme_color": "#075985", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]}
